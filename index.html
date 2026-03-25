@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sudoku Competition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>✨ Aksharam-2026 👑🎉</h1>
+<h1>🧩Sudoku Competition (Level-2)</h1>
+<h2>Test your logic & speed ⏱️🔥</h2>
+
+<div id="formPage">
+  <div class="formBox">
+    
+
+    <input type="text" id="name" placeholder="👤 Enter your name">
+    <input type="text" id="college" placeholder="🏫 College name">
+    <input type="text" id="dept" placeholder="📚 Department">
+
+    <button onclick="startGame()">🚀 Start Game</button>
+  </div>
+</div>
+<!-- GAME PAGE -->
+<div id="gamePage" style="display:none;">
+
+  <div id="topBar">
+    <div id="timer">20:00</div>
+    <div id="playerName"></div>
+  </div>
+
+  <table id="grid"></table>
+
+  <!-- KEYPAD -->
+  <div id="keypad">
+  <button onclick="setNumber(1)">1</button>
+  <button onclick="setNumber(2)">2</button>
+  <button onclick="setNumber(3)">3</button>
+
+  <button onclick="setNumber(4)">4</button>
+  <button onclick="setNumber(5)">5</button>
+  <button onclick="setNumber(6)">6</button>
+
+  <button onclick="setNumber(7)">7</button>
+  <button onclick="setNumber(8)">8</button>
+  <button onclick="setNumber(9)">9</button>
+
+  <button onclick="backspace()">⌫</button>
+</div>
+
+  <button id="submitBtn" onclick="submitGame()">Submit</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
